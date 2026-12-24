@@ -3,7 +3,7 @@
  * Functions
  *
  * @package  WP_Donor
- * @author   Alexander Gruzov
+ * @author   Alex Kadyrov
  * @license  http://www.gnu.org/copyleft/gpl.html GNU General Public License
  * @link     https://github.com/gruz0/wp-donor
  */
